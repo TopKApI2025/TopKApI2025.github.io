@@ -333,6 +333,13 @@
           "img": "45.jfif",
           "price": "120.00",
           "desc": ""
+        },
+        {
+          "name_en": "New Item",
+          "name_ar": "",
+          "img": "",
+          "price": "0.00",
+          "desc": ""
         }
       ]
     },
